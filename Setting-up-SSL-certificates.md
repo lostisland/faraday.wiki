@@ -4,14 +4,10 @@ Developers on some systems will see the following error message when performing 
 
 This error can have 2 causes
 
-1.  You do not have the proper SSL certificates on your system
-
-This would be the case if no browser or other system application can view ssl sites
-
-To test, simply open up `https://encrypted.google.com/` in a browser.  If it loads, your system has SSL certificates available.  You may still be missing the specific SSL certificate for your transaction, however, this seems like it will be the minority of these cases.
-
-
-2.  OpenSSL is unaware of where the SSL certificates are located on your system
+1. You do not have the proper SSL certificates on your system.  This would be the case if no browser or other system application can view ssl sites. <br>  
+To test, open up `https://encrypted.google.com/` in a browser.  If it loads, your system has SSL certificates available.  If not, you may be missing SSL certificates.  This seems unlikely as most modern browsers install SSL certificates automatically.
+  
+2. OpenSSL is unaware of where the SSL certificates are located on your system
 
 ###Ubuntu 
 To locate your SSL certificate folder, type `openssl version -a`.  You should see a response similar to
@@ -27,16 +23,18 @@ Append `/certs` to the OPENSSLDIR listed, here it would be `/usr/lib/ssl/certs`.
 
 With this certs directory known, change your Faraday initializer to include this path as the `ca_path` variable.
 
-    connection = Faraday::Connection.new 'https://example.com', :ssl => {
+    connection = Faraday::Connection.new 'https://encrypted.google.com', :ssl => {
         :ca_path => "/usr/lib/ssl/certs"
     }
 
+HTTP requests using this object should now use that path for SSL certificates
 
-
+    connection.get '/search?q=asdf'
+  
 #Solutions to avoid
 
 Some online posts suggest disabling SSL with a command similar to the following: 
 
 `OpenSSL::SSL::VERIFY_PEER = OpenSSL::SSL::VERIFY_NONE`
 
-This is <strong>strongly discouraged</strong> in production code as you're weakening the encryption process by using unchecked security certificates.  This will open up your site or application to multiple types of cryptographic attacks.
+This will eliminate the `certificate verify failed` error.  However, it is <strong>strongly discouraged</strong> in production code as you're weakening the encryption process by using unchecked security certificates.  This will open up your site to multiple types of cryptographic attacks.
