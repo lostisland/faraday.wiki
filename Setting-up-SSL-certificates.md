@@ -1,6 +1,6 @@
 ##Background and Setup
 
-Faraday requires a little extra configuration for users who want to use SSL/HTTPS.  Typically any log in, authentication, and payment processing will use HTTPS.  Most systems will already have a Certificate Authority (CA) certificates bundle available already.  Prior to performing SSL transactions, Faraday needs to know where the system's CA certificates are located.  If Faraday is used for only HTTP, then no SSL setup is necessary.  Otherwise, follow the steps below to set up the proper CA paths.
+Faraday requires a little extra configuration for users who want to use SSL/HTTPS.  Typically any log in, authentication, or payment processing will use HTTPS.  Most systems will already have a Certificate Authority (CA) certificates bundle available already.  Prior to performing SSL transactions, Faraday needs to know where the system's CA certificates are located.  If Faraday is used for only HTTP, then no SSL setup is necessary.  Otherwise, follow the steps below to set up the proper CA paths.
 
 ###Ubuntu 
 To locate your SSL certificate folder, type `openssl version -a`.  You should see a response similar to
@@ -27,7 +27,7 @@ HTTP requests using this object will now use that path for SSL certificates
 
 ## Error Messages
 
-Users who don't set up the CA path or set it up incorrectly will see the following error: 
+Users who don't set up the CA path or set it up incorrectly will see the following error when performing HTTPS transactions: 
 
 `OpenSSL::SSL::SSLError (SSL_connect returned=1 errno=0 state=SSLv3 read server certificate B: certificate verify failed):`
 
@@ -35,7 +35,7 @@ This error can have 2 causes
 
 1. You do not have the proper SSL certificates on your system.  This would be the case if no browser or other system application can view ssl sites. <br>  
 To test, open up `https://encrypted.google.com/` in a browser.  If it loads, your system has SSL certificates available.  If not, you may be missing SSL certificates.  This seems unlikely as most modern browsers install SSL certificates automatically.
-  
+
 2. OpenSSL is unaware of where the SSL certificates are located on your system.  See the background section above for information on setting up your Certificate Authority (CA) path.
 
 
