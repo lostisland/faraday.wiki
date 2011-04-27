@@ -34,8 +34,8 @@ Users who don't set up the CA path or set it up incorrectly will see the followi
 This error can have 2 causes
 
 1. You do not have the proper SSL certificates on your system.  This would be the case if no browser or other system application can view ssl sites. <br>  
-To test, open up `https://encrypted.google.com/` in a browser.  If it loads, your system has SSL certificates available.  If not, you may be missing SSL certificates.  This seems unlikely as most modern browsers install SSL certificates automatically.<br>
-If this is indeed the case, you may download an SSL [https://certs.godaddy.com/anonymous/repository.seam](certificates bundle from GoDaddy), which is a certificate authority.  The specific file you will need depends on your web server.
+To test, open up `https://encrypted.google.com/` in a browser.  If it loads, your system has SSL certificates available.  If not, you may be missing SSL certificates.  This seems unlikely as most modern browsers install SSL certificates automatically.<br>  
+However, if this is the case, you may download an SSL [https://certs.godaddy.com/anonymous/repository.seam](certificates bundle from GoDaddy), which is a certificate authority.  The specific file you will need depends on your web server.
 
 2. OpenSSL is unaware of where the SSL certificates are located on your system.  See the background section above for information on setting up your Certificate Authority (CA) path.
 
