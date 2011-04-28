@@ -25,6 +25,12 @@ HTTP requests using this object will now use that path for SSL certificates
     connection.get '/search?q=asdf' # returns successful result
   
 
+If this solution isn't working you can download a local copy of the official Mozilla certificate and set the path to this certificate file, as well. [[http://www.cacert.org/index.php?id=3]]
+
+    connection = Faraday::Connection.new 'https://encrypted.google.com', :ssl => {
+        :ca_file => "PATH_TO_YOUR_LOCAL_CERTIFICATE_COPY"
+    }
+
 ## Error Messages
 
 Users who don't set up the CA path or set it up incorrectly will see the following error when performing HTTPS transactions: 
