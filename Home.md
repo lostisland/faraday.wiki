@@ -16,6 +16,7 @@ Apart from bundled request/response middleware that comes with Faraday, these 3r
 * [twitter][]
 * [instagram][]
 * [indextank][]
+* [freckly][]
 
 [faraday]: https://github.com/technoweenie/faraday
 [faraday-stack]: https://github.com/mislav/faraday-stack
@@ -23,3 +24,4 @@ Apart from bundled request/response middleware that comes with Faraday, these 3r
 [twitter]: https://github.com/jnunemaker/twitter
 [instagram]: https://github.com/Instagram/instagram-ruby-gem
 [indextank]: https://github.com/flaptor/indextank-rb
+[freckly]: https://github.com/railslove/Freckly
