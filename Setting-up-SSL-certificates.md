@@ -23,7 +23,15 @@ With this certs directory known, change your Faraday initializer to include this
 HTTP requests using this object will now use that path for SSL certificates
 
     connection.get '/search?q=asdf' # returns successful result
- 
+
+### Heroku
+
+Users report that on Heroku, they have to point to the specific file `ca-certificates.crt`, like so
+
+    connection = Faraday::Connection.new 'https://encrypted.google.com', :ssl => {
+        :ca_file => '/usr/lib/ssl/certs/ca-certificates.crt'}
+
+
 ## Error Messages
 
 Users who don't set up the CA path or set it up incorrectly will see the following error when performing HTTPS transactions: 
