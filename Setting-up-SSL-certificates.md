@@ -26,7 +26,7 @@ HTTP requests using this object will now use that path for SSL certificates
 
 ### Heroku, Fedora, CentOS
 
-Users report that on Heroku, Fedora and CentOS, they have to point to the specific file `ca-certificates.crt`, like so (Heroku example displayed)
+Users report that on Heroku, Fedora and CentOS, they have to point to a specific file, like so (Heroku example displayed)
 
     connection = Faraday::Connection.new 'https://encrypted.google.com', :ssl => {
         :ca_file => '/usr/lib/ssl/certs/ca-certificates.crt'}
