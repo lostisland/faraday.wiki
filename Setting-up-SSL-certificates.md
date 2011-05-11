@@ -31,7 +31,7 @@ Users report that on Heroku, Fedora and CentOS, they have to point to the specif
     connection = Faraday::Connection.new 'https://encrypted.google.com', :ssl => {
         :ca_file => '/usr/lib/ssl/certs/ca-certificates.crt'}
 
-For Fedora and CentOS, use the path `/etc/pki/tls/certs/ca-bundle.crt` instead, or find your system path with `openssl version -a`.
+For Fedora and CentOS, use the path and file `/etc/pki/tls/certs/ca-bundle.crt` instead, or find your system path with `openssl version -a`.
 
 
 ## Error Messages
