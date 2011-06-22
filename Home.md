@@ -8,8 +8,8 @@ For talking to APIs in a secure way (HTTPS), see [[Setting up SSL certificates]]
 
 Apart from bundled request/response middleware that comes with Faraday, these 3rd-party project provide extra middleware:
 
-* [faraday_middleware][]
-* [faraday-stack][]
+* [faraday_middleware][] (oauth requests and response parsing)
+* [faraday-stack][] (follow redirects, response parsing, and others)
 
 ## Projects using Faraday
 
