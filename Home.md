@@ -10,6 +10,7 @@ Apart from bundled request/response middleware that comes with Faraday, these 3r
 
 * [faraday_middleware][] (oauth requests and response parsing)
 * [faraday-stack][] (follow redirects, response parsing, and others)
+* [faraday_yaml][] (YAML request/response parsing)
 
 ## Projects using Faraday
 
@@ -21,6 +22,7 @@ Apart from bundled request/response middleware that comes with Faraday, these 3r
 [faraday]: https://github.com/technoweenie/faraday
 [faraday-stack]: https://github.com/mislav/faraday-stack
 [faraday_middleware]: https://github.com/pengwynn/faraday_middleware
+[faraday_yaml]: https://github.com/dmarkow/faraday_yaml
 [twitter]: https://github.com/jnunemaker/twitter
 [instagram]: https://github.com/Instagram/instagram-ruby-gem
 [indextank]: https://github.com/flaptor/indextank-rb
