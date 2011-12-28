@@ -20,6 +20,25 @@ Big release.  Hopefully no big changes for awhile (famous last words).
 
 See [#88: Connection#get to accept query parameters?](https://github.com/technoweenie/faraday/issues/88)
 
+### Allow Bodies on Get/Delete.
+
+It's rare, but it happens.  For instance, the Elastic Search API depends on this.
+
+One reason this doesn't work in net/http is that we use `#get`:
+
+```ruby
+http_response = if :get == env[:method]
+  # prefer `get` to `request` because the former handles gzip (ruby 1.9)
+  http.get url.request_uri, env[:request_headers]
+else
+  http.request http_request, env[:body]
+end
+```
+
+### Add a GZip middleware
+
+I'm not sure how good common support for GZip encoding is among HTTP client libraries, but it would make for a sweet middleware.
+
 ### Streaming Request/Responses
 
 I like the way Rack handles this.
