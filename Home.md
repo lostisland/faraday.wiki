@@ -14,12 +14,12 @@ Apart from bundled request/response middleware that comes with Faraday, these 3r
 
 ## Projects using Faraday
 
+* [dm-faraday-adapter][] (experimental)
 * [freckly][]
 * [GitHub Services][]
 * [indextank][]
 * [instagram][]
 * [twitter][]
-* [dm-faraday-adapter][] (experimental)
 
 [faraday]: https://github.com/technoweenie/faraday
 [faraday-stack]: https://github.com/mislav/faraday-stack
