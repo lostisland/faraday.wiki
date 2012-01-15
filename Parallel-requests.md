@@ -4,12 +4,12 @@
 
 Note about picking the right adapter.
 
-~~~ rb
+``` rb
 conn.in_parallel do
   resp1 = conn.get('/one')
   resp2 = conn.get('/two')
 end
-~~~
+```
 
 Note about at which point response bodies are available.
 
@@ -17,12 +17,12 @@ Note about at which point response bodies are available.
 
 Using the manager directly.
 
-~~~ rb
+``` rb
 conn.in_parallel(manager) do ...
-~~~
+```
 
 ## Explicitly setting the default parallel manager
 
-~~~ rb
+``` rb
 conn = Faraday.new :parallel_manager => manager
-~~~
+```
