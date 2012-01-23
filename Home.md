@@ -22,6 +22,7 @@ Apart from bundled request/response middleware that comes with Faraday, these 3r
 * [indextank][]
 * [instagram][]
 * [twitter][]
+* [pandastream][]
 
 [faraday]: https://github.com/technoweenie/faraday
 [faraday-stack]: https://github.com/mislav/faraday-stack
@@ -33,3 +34,4 @@ Apart from bundled request/response middleware that comes with Faraday, these 3r
 [freckly]: https://github.com/railslove/Freckly
 [GitHub Services]: https://github.com/github/github-services
 [dm-faraday-adapter]: https://github.com/lgierth/dm-faraday-adapter
+[pandastream]: https://github.com/pandastream/panda_gem
