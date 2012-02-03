@@ -10,12 +10,13 @@ For talking to APIs in a secure way (HTTPS), see [[Setting up SSL certificates]]
 
 Apart from bundled request/response middleware that comes with Faraday, these 3rd-party project provide extra middleware:
 
-* [faraday_middleware][] (oauth requests and response parsing)
-* [faraday-stack][] (follow redirects, response parsing, and others)
+* [faraday_middleware][] (oauth requests, response parsing, caching, and more)
+* [faraday-stack][] (follow redirects, response parsing, and other) – **deprecated** in favor of faraday_middleware
 * [faraday_yaml][] (YAML request/response parsing)
 
 ## Projects using Faraday
 
+* [oauth2][]
 * [dm-faraday-adapter][] (experimental)
 * [freckly][]
 * [GitHub Services][]
@@ -35,3 +36,4 @@ Apart from bundled request/response middleware that comes with Faraday, these 3r
 [GitHub Services]: https://github.com/github/github-services
 [dm-faraday-adapter]: https://github.com/lgierth/dm-faraday-adapter
 [pandastream]: https://github.com/pandastream/panda_gem
+[oauth2]: https://github.com/intridea/oauth2 "A Ruby wrapper for the OAuth 2.0 protocol"
