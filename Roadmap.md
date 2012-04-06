@@ -16,11 +16,11 @@ Big release.  Hopefully no big changes for awhile (famous last words).
 
 ## Ideas
 
-### Get/Head/Delete support setting query parameters
+### <del>Get/Head/Delete support setting query parameters</del>
 
 See [#88: Connection#get to accept query parameters?](https://github.com/technoweenie/faraday/issues/88)
 
-### Allow Bodies on Get/Delete.
+### <del>Allow Bodies on Get/Delete.</del>
 
 It's rare, but it happens.  For instance, the Elastic Search API depends on this.
 
