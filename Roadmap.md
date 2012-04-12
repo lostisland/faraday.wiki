@@ -37,13 +37,13 @@ end
 
 ### Add a GZip middleware
 
-I'm not sure how good common support for GZip encoding is among HTTP client libraries, but it would make for a sweet middleware.
+I'm not sure how good common support for GZip encoding is among HTTP client libraries, but it would make for a sweet middleware.  Not a blocker, for any major release.
 
 ### Streaming Request/Responses
 
 I like the way Rack handles this.
 
-```
+```ruby
 res = Faraday.get('http://host.com/big-file.zip')
 File.open('big-file.zip', 'w') do |f|
   res.each do |chunk|
