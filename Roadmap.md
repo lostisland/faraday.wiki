@@ -12,24 +12,7 @@ Big release.  Hopefully no big changes for awhile (famous last words).
 
 ## Ideas
 
-### <del>Get/Head/Delete support setting query parameters</del> Done
-
-See [#88: Connection#get to accept query parameters?](https://github.com/technoweenie/faraday/issues/88)
-
-### <del>Allow Bodies on Get/Delete.</del> Done
-
-It's rare, but it happens.  For instance, the Elastic Search API depends on this.
-
-One reason this doesn't work in net/http is that we use `#get`:
-
-```ruby
-http_response = if :get == env[:method]
-  # prefer `get` to `request` because the former handles gzip (ruby 1.9)
-  http.get url.request_uri, env[:request_headers]
-else
-  http.request http_request, env[:body]
-end
-```
+See the [Faraday v1.0 Milestone](https://github.com/technoweenie/faraday/issues?milestone=1&state=open).
 
 ### Add a GZip middleware
 
