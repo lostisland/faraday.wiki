@@ -2,10 +2,6 @@ Let's get Faraday 1.0 out before the world ends!
 
 ## Rough Schedule
 
-### 0.8
-
-This will be a bug fix and pull request release.  No big changes, but some new features (retries middleware, jruby support, etc).
-
 ### 0.9
 
 This will be where any big changes for 1.0 are tested, before being finalized.
