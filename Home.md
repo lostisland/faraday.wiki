@@ -16,14 +16,16 @@ Apart from bundled request/response middleware that comes with Faraday, these 3r
 
 ## Projects using Faraday
 
-* [oauth2][]
+Listed alphabetically:
+
 * [dm-faraday-adapter][] (experimental)
 * [freckly][]
 * [GitHub Services][]
-* [indextank][]
 * [instagram][]
-* [twitter][]
+* [oauth2][]
 * [pandastream][]
+* [Tinder][]
+* [twitter][]
 
 [faraday]: https://github.com/technoweenie/faraday
 [faraday-stack]: https://github.com/mislav/faraday-stack
@@ -31,7 +33,7 @@ Apart from bundled request/response middleware that comes with Faraday, these 3r
 [faraday_yaml]: https://github.com/dmarkow/faraday_yaml
 [twitter]: https://github.com/jnunemaker/twitter
 [instagram]: https://github.com/Instagram/instagram-ruby-gem
-[indextank]: https://github.com/flaptor/indextank-rb
+[Tinder]: https://github.com/collectiveidea/tinder
 [freckly]: https://github.com/railslove/Freckly
 [GitHub Services]: https://github.com/github/github-services
 [dm-faraday-adapter]: https://github.com/lgierth/dm-faraday-adapter
