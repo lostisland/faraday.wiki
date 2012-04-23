@@ -6,6 +6,8 @@ For talking to APIs in a secure way (HTTPS), see [[Setting up SSL certificates]]
 
 2012 will be the year of Faraday.  Check out the [[Roadmap]].
 
+Upgrading, check out the new [[Changelog]] (regarding 0.8 and above).
+
 ## Middleware
 
 Apart from bundled request/response middleware that comes with Faraday, these 3rd-party project provide extra middleware:
