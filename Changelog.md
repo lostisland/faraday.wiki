@@ -21,6 +21,8 @@ resp = http.get '/items' do |req|
 end
 ```
 
+Also, the ActionDispatch middleware was replaced in favor of the [Rack](https://github.com/technoweenie/faraday/blob/master/lib/faraday/adapter/rack.rb) one.  ActionDispatch may resurface in a separate gem if needed.
+
 ## Future Releases
 
 See the [[Roadmap]] for info on v0.9 and v1.0!
