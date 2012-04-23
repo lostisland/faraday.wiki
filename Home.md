@@ -23,6 +23,7 @@ Listed alphabetically:
 * [dm-faraday-adapter][] (experimental)
 * [freckly][]
 * [GitHub Services][]
+* [her][]
 * [instagram][]
 * [oauth2][]
 * [pandastream][]
@@ -34,6 +35,7 @@ Listed alphabetically:
 [faraday_middleware]: https://github.com/pengwynn/faraday_middleware
 [faraday_yaml]: https://github.com/dmarkow/faraday_yaml
 [twitter]: https://github.com/jnunemaker/twitter
+[her]: https://github.com/remiprev/her
 [instagram]: https://github.com/Instagram/instagram-ruby-gem
 [Tinder]: https://github.com/collectiveidea/tinder
 [freckly]: https://github.com/railslove/Freckly
