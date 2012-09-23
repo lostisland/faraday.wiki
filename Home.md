@@ -15,6 +15,7 @@ Apart from bundled request/response middleware that comes with Faraday, these 3r
 * [faraday_middleware][] (oauth requests, response parsing, caching, and more)
 * [faraday-stack][] (follow redirects, response parsing, and other) – **deprecated** in favor of faraday_middleware
 * [faraday_yaml][] (YAML request/response parsing)
+* [faraday_middleware-parse_oj][] (JSON response parsing with [Oj][])
 
 ## Projects using Faraday
 
@@ -30,11 +31,14 @@ Listed alphabetically:
 * [Tinder][]
 * [twitter][]
 * [vk-ruby][]
+* [vkontakte_api][]
 
 [faraday]: https://github.com/technoweenie/faraday
 [faraday-stack]: https://github.com/mislav/faraday-stack
 [faraday_middleware]: https://github.com/pengwynn/faraday_middleware
 [faraday_yaml]: https://github.com/dmarkow/faraday_yaml
+[faraday_middleware-parse_oj]: https://github.com/7even/faraday_middleware-parse_oj
+[Oj]: https://github.com/ohler55/oj
 [twitter]: https://github.com/jnunemaker/twitter
 [her]: https://github.com/remiprev/her
 [instagram]: https://github.com/Instagram/instagram-ruby-gem
@@ -45,3 +49,4 @@ Listed alphabetically:
 [pandastream]: https://github.com/pandastream/panda_gem
 [oauth2]: https://github.com/intridea/oauth2 "A Ruby wrapper for the OAuth 2.0 protocol"
 [vk-ruby]: https://github.com/zinenko/vk-ruby "Ruby wrapper for vk.com API."
+[vkontakte_api]: https://github.com/7even/vkontakte_api "Ruby-adapter for VKontakte API"
