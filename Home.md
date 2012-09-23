@@ -29,6 +29,7 @@ Listed alphabetically:
 * [pandastream][]
 * [Tinder][]
 * [twitter][]
+* [vk-ruby][]
 
 [faraday]: https://github.com/technoweenie/faraday
 [faraday-stack]: https://github.com/mislav/faraday-stack
@@ -43,3 +44,4 @@ Listed alphabetically:
 [dm-faraday-adapter]: https://github.com/lgierth/dm-faraday-adapter
 [pandastream]: https://github.com/pandastream/panda_gem
 [oauth2]: https://github.com/intridea/oauth2 "A Ruby wrapper for the OAuth 2.0 protocol"
+[vk-ruby]: https://github.com/zinenko/vk-ruby "Ruby wrapper for vk.com API."
