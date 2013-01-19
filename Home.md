@@ -33,9 +33,9 @@ Listed alphabetically:
 * [vk-ruby][]
 * [vkontakte_api][]
 
-[faraday]: https://github.com/technoweenie/faraday
+[faraday]: https://github.com/lostisland/faraday
 [faraday-stack]: https://github.com/mislav/faraday-stack
-[faraday_middleware]: https://github.com/pengwynn/faraday_middleware
+[faraday_middleware]: https://github.com/lostisland/faraday_middleware
 [faraday_yaml]: https://github.com/dmarkow/faraday_yaml
 [faraday_middleware-parse_oj]: https://github.com/7even/faraday_middleware-parse_oj
 [Oj]: https://github.com/ohler55/oj
