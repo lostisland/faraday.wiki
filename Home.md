@@ -29,6 +29,7 @@ Listed alphabetically:
 * [oauth2][]
 * [pandastream][]
 * [Tinder][]
+* [travis][]
 * [twitter][]
 * [vk-ruby][]
 * [vkontakte_api][]
@@ -50,3 +51,4 @@ Listed alphabetically:
 [oauth2]: https://github.com/intridea/oauth2 "A Ruby wrapper for the OAuth 2.0 protocol"
 [vk-ruby]: https://github.com/zinenko/vk-ruby "Ruby wrapper for vk.com API."
 [vkontakte_api]: https://github.com/7even/vkontakte_api "Ruby-adapter for VKontakte API"
+[travis]: https://github.com/travis-ci/travis "Travis CI command line client and Ruby library"
