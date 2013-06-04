@@ -17,11 +17,17 @@ Apart from bundled request/response middleware that comes with Faraday, these 3r
 * [faraday_yaml][] (YAML request/response parsing)
 * [faraday_middleware-parse_oj][] (JSON response parsing with [Oj][])
 
+## Adapters
+
+External repositories for faraday adapters:
+
+* [dm-faraday-adapter][] (experimental)
+* [rack-client] [] (>= v0.4.2)
+
 ## Projects using Faraday
 
 Listed alphabetically:
 
-* [dm-faraday-adapter][] (experimental)
 * [freckly][]
 * [GitHub Services][]
 * [her][]
@@ -52,3 +58,4 @@ Listed alphabetically:
 [vk-ruby]: https://github.com/zinenko/vk-ruby "Ruby wrapper for vk.com API."
 [vkontakte_api]: https://github.com/7even/vkontakte_api "Ruby-adapter for VKontakte API"
 [travis]: https://github.com/travis-ci/travis "Travis CI command line client and Ruby library"
+[rack-client]: https://github.com/halorgium/rack-client
