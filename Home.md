@@ -4,7 +4,7 @@
 
 For talking to APIs in a secure way (HTTPS), see [[Setting up SSL certificates]].
 
-2012 will be the year of Faraday.  Check out the [[Roadmap]].
+<del>2012</del> 2013 will be the year of Faraday.  Check out the [[Roadmap]].
 
 Upgrading, check out the new [[Changelog]] (regarding 0.8 and above).
 
