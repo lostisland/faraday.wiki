@@ -14,18 +14,18 @@ conn = Faraday.new(:url => "http://coolness.com") do |faraday|
 end
 
 conn.in_parallel do
-  resp1 = conn.get('/one')
-  resp2 = conn.get('/two')
+  response1 = conn.get('/one')
+  response2 = conn.get('/two')
 
   # these will return nil here since the
   # requests haven't been completed
-  resp1.body
-  resp2.body
+  response1.body
+  response2.body
 end
 
 # at this point the response information you expected should be fully available to you.
-resp1.body # resp1.status, etc
-resp2.body
+response1.body # response1.status, etc
+response2.body
 ```
 
 All of the response data will be `nil` (`resp.body`, `resp.status`, etc.) until all of the requests in parallel are completed. Which means you'll want to wait until you are outside the block to handle any of the responses.
