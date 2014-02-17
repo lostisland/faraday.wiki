@@ -6,11 +6,12 @@ When you initialize a new Faraday object, make sure to declare a proper adapter 
 
 ``` rb
 require 'typhoeus'
+require 'typhoeus/adapters/faraday'
 
 response1, response2 = nil
 
 conn = Faraday.new(:url => "http://coolness.com") do |faraday|
-  faraday.adapter Faraday::Adapter::Typhoeus
+  faraday.adapter :typhoeus
 end
 
 conn.in_parallel do
