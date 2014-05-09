@@ -16,6 +16,7 @@ Apart from bundled request/response middleware that comes with Faraday, these 3r
 * [faraday-stack][] (follow redirects, response parsing, and other) – **deprecated** in favor of faraday_middleware
 * [faraday_yaml][] (YAML request/response parsing)
 * [faraday_middleware-parse_oj][] (JSON response parsing with [Oj][])
+* [faraday_utf](https://github.com/zinenko/faraday_utf) middlewares for processing utf
 
 ## Adapters
 
