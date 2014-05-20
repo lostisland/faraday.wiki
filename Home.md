@@ -17,6 +17,7 @@ Apart from bundled request/response middleware that comes with Faraday, these 3r
 * [faraday_yaml][] (YAML request/response parsing)
 * [faraday_middleware-parse_oj][] (JSON response parsing with [Oj][])
 * [faraday_utf](https://github.com/zinenko/faraday_utf) middlewares for processing utf
+* [faraday-request-timer](https://github.com/canaryup/faraday-request-timer) (adds request time to responses)
 
 ## Adapters
 
