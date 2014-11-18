@@ -53,6 +53,8 @@ However, if this is the case, you may download an SSL [certificates bundle from 
 
 Some online posts suggest disabling SSL with a command similar to the following: 
 
-`OpenSSL::SSL::VERIFY_PEER = OpenSSL::SSL::VERIFY_NONE`
+```ruby
+conn = Faraday.new("<host>", { ssl: { verify: false } })
+```
 
 This will eliminate the `certificate verify failed` error.  However, it is <strong>strongly discouraged</strong> in production code as you're weakening the encryption process by using unchecked security certificates.  This will open up your site to multiple types of cryptographic attacks.
