@@ -20,6 +20,10 @@ With this certs directory known, change your Faraday initializer to include this
         :ca_path => "/usr/lib/ssl/certs"
     }
 
+The location of the certificates can also be set system wide by setting it in the environment, for example:
+
+    export SSL_CERT_FILE=/usr/lib/ssl/certs/ca-certificates.crt
+
 HTTP requests using this object will now use that path for SSL certificates
 
     connection.get '/search?q=asdf' # returns successful result
