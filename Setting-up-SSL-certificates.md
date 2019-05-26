@@ -1,8 +1,9 @@
-##Background and Setup
+## Background and Setup
 
-Faraday requires a little extra configuration for users who want to use SSL/HTTPS.  Typically any log in, authentication, or payment processing will use HTTPS.  Most systems will already have a Certificate Authority (CA) certificates bundle available already.  Prior to performing SSL transactions, Faraday needs to know where the system's CA certificates are located.  If Faraday is used for only HTTP, then no SSL setup is necessary.  Otherwise, follow the steps below to set up the proper CA paths.
+Faraday requires a little extra configuration for users who want to use SSL/HTTPS.  Typically any login, authentication, or payment processing will use HTTPS.  Most systems will already have a Certificate Authority (CA) certificates bundle available already.  Prior to performing SSL transactions, Faraday needs to know where the system's CA certificates are located.  If Faraday is used for only HTTP, then no SSL setup is necessary.  Otherwise, follow the steps below to set up the proper CA paths.
 
-###Ubuntu 
+### Ubuntu
+
 To locate your SSL certificate folder, type `openssl version -a`.  You should see a response similar to
 
     OpenSSL 0.9.8o 01 Jun 2010
@@ -32,8 +33,10 @@ HTTP requests using this object will now use that path for SSL certificates
 
 Users report that on Heroku, Fedora and CentOS, they have to point to a specific file, like so (Heroku example displayed)
 
+```ruby
     connection = Faraday::Connection.new 'https://encrypted.google.com', :ssl => {
         :ca_file => '/usr/lib/ssl/certs/ca-certificates.crt'}
+```
 
 For Fedora and CentOS, use the path and file `/etc/pki/tls/certs/ca-bundle.crt` instead, or find your system path with `openssl version -a`.
 
@@ -46,14 +49,14 @@ Users who don't set up the CA path or set it up incorrectly will see the followi
 
 This error can have 2 causes
 
-1. You do not have the proper SSL certificates on your system.  This would be the case if no browser or other system application can view ssl sites. <br>  
-To test, open up `https://encrypted.google.com/` in a browser.  If it loads, your system has SSL certificates available.  If not, you may be missing SSL certificates.  This seems unlikely as most modern browsers install SSL certificates automatically.<br>  
+1. You do not have the proper SSL certificates on your system.  This would be the case if no browser or other system application can view SSL sites. <br>  
+To test this, navigate to `https://encrypted.google.com/` in a browser.  If it loads, your system has SSL certificates available.  If not, you may be missing SSL certificates.  This seems unlikely as most modern browsers install SSL certificates automatically.<br>  
 However, if this is the case, you may download an SSL [certificates bundle from GoDaddy](https://certs.godaddy.com/anonymous/repository.seam) , which is a certificate authority.  The specific file you will need depends on your web server.
 
 2. OpenSSL is unaware of where the SSL certificates are located on your system.  See the background section above for information on setting up your Certificate Authority (CA) path.
 
 
-#Solutions to avoid
+# Solutions to avoid
 
 Some online posts suggest disabling SSL with a command similar to the following: 
 
